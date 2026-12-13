@@ -12,7 +12,7 @@ MAX_CHARS = 180
 
 LINE = (
     "Stunning graphics, but the battery dies by 3 p.m., knees creak at "
-    "level 30, and nobody read the manual — ★★☆☆☆.\n"
+    "level 30, and nobody read the manual: ★★☆☆☆.\n"
 )
 
 
